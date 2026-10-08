@@ -1,0 +1,13 @@
+{
+	"security.allowedUNCHosts": [
+		"wsl.localhost"
+	],
+	"js/ts.tsserver.automaticTypeAcquisition.enabled": false,
+	"files.watcherExclude": {
+		"**/node_modules/**": true,
+		"**/build/**": true,
+		"**/build-module/**": true,
+		"**/build-style/**": true,
+		"**/build-types/**": true
+	}
+}
